@@ -1,0 +1,13 @@
+{
+  "domain": "lung_thruster",
+  "name": "Lung Thruster",
+  "codeowners": ["@a-pangers"],
+  "config_flow": true,
+  "dependencies": ["auth", "http"],
+  "documentation": "https://github.com/a-pangers/lung-thruster-home-assistant",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/a-pangers/lung-thruster-home-assistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

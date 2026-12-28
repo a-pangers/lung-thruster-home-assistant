@@ -1,0 +1,239 @@
+{
+  "config": {
+    "step": {
+      "reauth_confirm": {
+        "title": "Link the game again",
+        "description": "The link to the game has ended. Press Submit to open the game and press Allow again."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one Lung Thruster setup is allowed.",
+      "reauth_successful": "The game is linked again.",
+      "user_rejected_authorize": "You did not allow the game to share the ride.",
+      "oauth_error": "The game could not start the linking.",
+      "oauth_failed": "The linking with the game did not work.",
+      "oauth_timeout": "The game did not answer in time.",
+      "oauth_unauthorized": "The game said this system may not link.",
+      "no_url_available": "There is no address to link with.",
+      "authorize_url_timeout": "The game did not open the linking page in time.",
+      "missing_configuration": "This setup is missing its details. Remove it and set it up again."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "state": {
+        "name": "Ride state",
+        "state": {
+          "not_riding": "Not riding",
+          "getting_ready": "Getting ready",
+          "riding": "Riding",
+          "stopped": "Stopped",
+          "finished": "Finished"
+        }
+      },
+      "sensor_power": {
+        "name": "Power sensor",
+        "state": {
+          "real": "Real",
+          "simulated": "Simulated",
+          "missing": "Missing"
+        }
+      },
+      "sensor_heart": {
+        "name": "Heart sensor",
+        "state": {
+          "real": "Real",
+          "simulated": "Simulated",
+          "missing": "Missing"
+        }
+      },
+      "sensor_cadence": {
+        "name": "Cadence sensor",
+        "state": {
+          "real": "Real",
+          "simulated": "Simulated",
+          "missing": "Missing"
+        }
+      },
+      "target_power_w": { "name": "Target power" },
+      "target_heart_low_bpm": { "name": "Low heart rate target" },
+      "target_heart_high_bpm": { "name": "High heart rate target" },
+      "target_pct": { "name": "Share of target power" },
+      "on_target": {
+        "name": "On target",
+        "state": {
+          "on": "On",
+          "under": "Under",
+          "over": "Over"
+        }
+      },
+      "on_target_effort_s": { "name": "Time on target in this effort" },
+      "on_target_ride_s": { "name": "Time on target in the ride" },
+      "power_w": { "name": "Power" },
+      "power_3s_w": { "name": "Power 3 s average" },
+      "power_10s_w": { "name": "Power 10 s average" },
+      "power_30s_w": { "name": "Power 30 s average" },
+      "power_zone": { "name": "Power zone" },
+      "power_avg_effort_w": { "name": "Average power in this effort" },
+      "power_max_effort_w": { "name": "Highest power in this effort" },
+      "power_avg_ride_w": { "name": "Average power in the ride" },
+      "power_max_ride_w": { "name": "Highest power in the ride" },
+      "ftp_w": { "name": "Threshold power" },
+      "heart_bpm": { "name": "Heart rate" },
+      "heart_pct": { "name": "Share of maximum heart rate" },
+      "heart_zone": { "name": "Heart rate zone" },
+      "heart_avg_ride_bpm": { "name": "Average heart rate in the ride" },
+      "heart_max_ride_bpm": { "name": "Highest heart rate in the ride" },
+      "heart_drop_bpm": { "name": "Heart rate drop" },
+      "cadence_rpm": { "name": "Cadence" },
+      "cadence_avg_ride_rpm": { "name": "Average cadence in the ride" },
+      "power_zone_1_s": { "name": "Time in power zone 1" },
+      "power_zone_2_s": { "name": "Time in power zone 2" },
+      "power_zone_3_s": { "name": "Time in power zone 3" },
+      "power_zone_4_s": { "name": "Time in power zone 4" },
+      "power_zone_5_s": { "name": "Time in power zone 5" },
+      "power_zone_6_s": { "name": "Time in power zone 6" },
+      "heart_zone_1_s": { "name": "Time in heart rate zone 1" },
+      "heart_zone_2_s": { "name": "Time in heart rate zone 2" },
+      "heart_zone_3_s": { "name": "Time in heart rate zone 3" },
+      "heart_zone_4_s": { "name": "Time in heart rate zone 4" },
+      "heart_zone_5_s": { "name": "Time in heart rate zone 5" },
+      "energy_kj": { "name": "Work done" },
+      "power_normalised_w": { "name": "Normalised power" },
+      "intensity": { "name": "Intensity" },
+      "training_load": { "name": "Training load" },
+      "workout": { "name": "Workout" },
+      "stage": {
+        "name": "Stage",
+        "state": {
+          "warm_up": "Warm up",
+          "effort": "Effort",
+          "recovery": "Recovery",
+          "cooldown": "Cool down"
+        }
+      },
+      "stage_name": { "name": "Stage name" },
+      "effort_number": { "name": "Effort number" },
+      "effort_count": { "name": "Effort count" },
+      "stage_elapsed_s": { "name": "Time since the stage started" },
+      "stage_left_s": { "name": "Time left in stage" },
+      "next_stage": {
+        "name": "Next stage",
+        "state": {
+          "warm_up": "Warm up",
+          "effort": "Effort",
+          "recovery": "Recovery",
+          "cooldown": "Cool down"
+        }
+      },
+      "next_stage_name": { "name": "Next stage name" },
+      "next_target_w": { "name": "Next target power" },
+      "next_target_pct_ftp": { "name": "Next target share of threshold power" },
+      "next_stage_s": { "name": "Time in next stage" },
+      "elapsed_s": { "name": "Time since the ride started" },
+      "left_s": { "name": "Time left in the ride" },
+      "shield_pct": { "name": "Shield left" },
+      "danger_pct": { "name": "Danger" },
+      "enemies_near": { "name": "Enemies near" },
+      "enemies_chasing": { "name": "Enemies chasing" },
+      "enemies_approaching": { "name": "Enemies approaching" },
+      "nearest_enemy_px": { "name": "Distance to nearest enemy" },
+      "nearest_enemy_deg": { "name": "Side of nearest enemy" },
+      "nearest_enemy_kind": {
+        "name": "Kind of nearest enemy",
+        "state": {
+          "swarm": "Swarm",
+          "hunter": "Hunter",
+          "boss": "Boss",
+          "other": "Other"
+        }
+      },
+      "boss": {
+        "name": "Boss",
+        "state": {
+          "none": "None",
+          "hunting": "Hunting",
+          "running": "Running"
+        }
+      },
+      "boss_health_pct": { "name": "Boss health" },
+      "boss_weapon_pct": { "name": "Boss weapon" },
+      "refuelling": {
+        "name": "Refuelling",
+        "state": {
+          "off": "Off",
+          "joining": "Joining",
+          "joined": "Joined",
+          "too_fast": "Too fast",
+          "too_slow": "Too slow",
+          "leaving": "Leaving"
+        }
+      },
+      "hits": { "name": "Hits taken" },
+      "enemies_destroyed": { "name": "Enemies destroyed" },
+      "scrap_collected": { "name": "Scrap collected" },
+      "stars": { "name": "Stars earned" },
+      "stars_possible": { "name": "Stars possible" },
+      "halos": { "name": "Halos" },
+      "heat_pct": { "name": "Heat" },
+      "companion_says": { "name": "Companion line" }
+    },
+    "binary_sensor": {
+      "shield_low": { "name": "Shield low" },
+      "cooling": { "name": "Cooling" },
+      "companion_shield": { "name": "Companion shield up" }
+    },
+    "event": {
+      "training_moment": {
+        "name": "Training moment",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "ride_started": "Ride started",
+              "ride_stopped": "Ride stopped",
+              "ride_resumed": "Ride resumed",
+              "ride_finished": "Ride finished",
+              "effort_started": "Effort started",
+              "stage_ending": "Stage ending",
+              "on_target": "On target",
+              "under_target": "Under target",
+              "over_target": "Over target",
+              "effort_finished": "Effort finished",
+              "recovery_started": "Recovery started",
+              "power_zone_changed": "Power zone changed",
+              "heart_zone_changed": "Heart rate zone changed",
+              "best_power": "Best power",
+              "sensor_lost": "Sensor lost",
+              "sensor_back": "Sensor back"
+            }
+          }
+        }
+      },
+      "game_moment": {
+        "name": "Game moment",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "enemies_approaching": "Enemies approaching",
+              "hit_taken": "Hit taken",
+              "shield_low": "Shield low",
+              "shield_recovered": "Shield recovered",
+              "ship_lost": "Ship lost",
+              "halo_gained": "Halo gained",
+              "enemy_destroyed": "Enemy destroyed",
+              "swarm_cleared": "Swarm cleared",
+              "refuelling_started": "Refuelling started",
+              "refuelling_ended": "Refuelling ended",
+              "star_earned": "Star earned",
+              "boss_arrived": "Boss arrived",
+              "boss_weapon_broken": "Boss weapon broken",
+              "boss_destroyed": "Boss destroyed",
+              "scrap_collected": "Scrap collected",
+              "dome_up": "Dome up"
+            }
+          }
+        }
+      }
+    }
+  }
+}
